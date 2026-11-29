@@ -115,6 +115,6 @@ With appropriate privacy protections, evaluate whether people can find and reach
 
 # Prototype
 
-Open `index.html` in a modern browser to try the responsive ENOWA web prototype. No installation or server is required. Switch between English and Japanese using the language button. Explore the sample directory by topic, municipality or search; try the checklist and the simulated contact flow.
+Open `index.html` in a modern browser to try the responsive ENOWA web prototype. No installation or server is required. Switch between English and Japanese using the language button. Explore official resources by topic, municipality or search; try the checklist and the simulated contact flow.
 
-Directory entries are fictional examples, and the contact form does not send or retain a request. Checklist progress and language preference are stored locally in the browser. This prototype is not a production service; real listings, translations, accessibility, referral arrangements, privacy and health content need review before launch.
+Directory entries link to official national, Shimane Prefecture and municipal sources reviewed on 29 November 2026. Confirm current eligibility, schedules, availability and language support with the responsible organisation. The contact form is a demonstration and does not send or retain a request. Checklist progress and language preference are stored locally in the browser. This prototype is not a production service; real listings, translations, accessibility, referral arrangements, privacy and health content need review before launch.
