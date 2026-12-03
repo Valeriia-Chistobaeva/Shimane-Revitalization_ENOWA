@@ -55,3 +55,16 @@ body{background:#fbf9f4}
 .privacy-panel{margin:22px 0;padding:24px;background:#eef8f1;border:1px solid #c9e2d1;border-radius:16px;color:#294e42}.privacy-panel h2,.privacy-panel h3{font-family:'Zen Maru Gothic','Nunito Sans',sans-serif;line-height:1.45}.privacy-panel p,.privacy-panel li{font-size:16px;line-height:1.7;color:#395c4c}.privacy-panel fieldset,.personal-journey fieldset{border:1px solid #c8ddcf;border-radius:12px;padding:16px;margin:18px 0}.privacy-panel legend,.personal-journey legend{font-weight:700;padding:0 6px}.privacy-panel label,.personal-journey fieldset label{display:flex;align-items:flex-start;gap:10px;margin:12px 0;line-height:1.55;font-size:16px}.privacy-panel input,.personal-journey fieldset input{accent-color:#286c50;width:20px;height:20px;margin:2px 0;flex:none}.privacy-panel button{margin-top:8px}.privacy-result{background:#fff;border-radius:10px;padding:14px 16px;margin-top:16px}.privacy-panel a{color:#245d47}.privacy-panel :focus-visible,.personal-journey input:focus-visible{outline:3px solid #d58759;outline-offset:3px}@media(max-width:550px){.privacy-panel{padding:19px}}
 .training-privacy-detail{background:#fff;border-radius:10px;padding:14px 16px;line-height:1.65;color:#294e42}.training-privacy h2{font-size:22px}
 .consultation-privacy label{font-weight:700;margin-bottom:7px}.consultation-privacy select{display:block;width:100%;max-width:620px;padding:12px;border:1px solid #bdd6c5;border-radius:10px;background:#fff;color:#294e42;font:inherit}.consultation-privacy li{margin:8px 0}.consult-privacy-summary:empty{display:none}
+/* Leave space around the language selector's arrow on desktop and mobile. */
+.lang-select{
+  appearance:none;
+  -webkit-appearance:none;
+  padding:10px 42px 10px 14px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='%23234e40' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right 14px center;
+  background-size:16px;
+}
+@media(max-width:550px){
+  .lang-select{max-width:160px;padding:9px 40px 9px 12px;background-position:right 12px center}
+}
